@@ -57,7 +57,7 @@
     "build:webpack": "webpack --mode production --config config/webpack/webpack.config.prod.js",<% } %><% if (options.exporter) { %>
     "export": "npm run build && gulp export",<% } %>
     "\n# RUN ------- ": "",
-    "dev": "npm-run-all check-node-version --parallel --race dev:*",
+    "dev": "npm-run-all check-node-version --parallel dev:*",
     "dev:serve": "cross-env NODE_ENV=development nitro-app-serve --open",
     "dev:watch": "gulp develop",
     "prod": "npm-run-all prod:*",

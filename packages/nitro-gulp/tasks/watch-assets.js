@@ -29,16 +29,25 @@ module.exports = (gulp) => {
 					.filter(Boolean)
 			: [];
 
+		let watcherCount = 0;
 		if (copyAssetsSrc.length) {
 			gulp.watch(copyAssetsSrc, options, gulp.series('copy-assets'));
+			watcherCount++;
 		}
 
 		if (minifyImagesSrc.length) {
 			gulp.watch(minifyImagesSrc, options, gulp.series('minify-images'));
+			watcherCount++;
 		}
 
 		if (svgSpritesSrc.length) {
 			gulp.watch(svgSpritesSrc, options, gulp.series('svg-sprites'));
+			watcherCount++;
+		}
+
+		if (watcherCount === 0) {
+			process.stdout.write('No watch sources configured in config/default/gulp.js\n');
+			return Promise.resolve();
 		}
 	};
 };

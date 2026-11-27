@@ -11,7 +11,7 @@
   "scripts": {
     "lint": "eslint lib tasks",
     "prepublishOnly": "npx -y pkg-ok@2.3.1",
-    "test": "npm run lint"
+    "test": "npm run lint && node --test tests/*.test.js"
   },
   "files": [
     "lib",

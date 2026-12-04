@@ -44,7 +44,7 @@
     "globby": "16.2.4",
     "hbs": "4.4.0",
     "hbs-utils": "0.0.4",
-    "html-validate": "11.24.0",
+    "html-validate": "11.25.0",
     "i18next": "27.2.10",
     "i18next-http-middleware": "3.11.1",
     "i18next-fs-backend": "2.7.3",

@@ -34,7 +34,7 @@
     "cssnano": "9.9.0",
     "config": "5.0.1",
     "image-minimizer-webpack-plugin": "5.0.0",
-    "fork-ts-checker-webpack-plugin": "9.2.0",
+    "fork-ts-checker-webpack-plugin": "9.2.3",
     "handlebars-loader": "1.7.3",
     "imagemin": "9.0.1",
     "mini-css-extract-plugin": "2.10.2",

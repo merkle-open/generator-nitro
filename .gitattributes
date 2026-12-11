@@ -9,6 +9,9 @@
 *.yaml text eol=lf
 *.bash_aliases text eol=lf
 
+# Bin scripts need LF (shebang), npm rewrites them otherwise.
+packages/*/bin/*.js text eol=lf
+
 # Denote all files that are truly binary and should not be modified.
 *.eot binary
 *.ttf binary
